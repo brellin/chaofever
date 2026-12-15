@@ -1,4 +1,8 @@
-export default function NotFound(props) {
-    console.log(props);
-    return <><h2>The requested page was not found.</h2></>;
+import Link from 'next/link';
+
+export default function NotFound() {
+    return <>
+        <p>That page wandered off like a Chao chasing a butterfly.</p>
+        <p><Link href="/"><a>Head back home</a></Link> or pick a guide from the menu.</p>
+    </>;
 }

@@ -23,7 +23,7 @@ export default function Gardens() {
             The garden to the right is the first garden you will have access to. This Garden contains two Chao eggs, which you will have to hatch. Also, in this Garden is the entrance to the Chao Race Stadium which you will find under the waterfall.
         </p>
 
-        <Image src={ hgarden } class="uhu" alt="Hero Garden" />
+        <Image src={ hgarden } alt="Hero Garden" />
 
         <p>
             You unlock the Hero Garden when you create a Hero Chao. This Garden floats on pink clouds and the center is marked by a fountain.
@@ -34,7 +34,7 @@ export default function Gardens() {
         </p>
 
 
-        <Image src={ dgarden } class="uhu" alt="Dark Garden" />
+        <Image src={ dgarden } alt="Dark Garden" />
 
         <p>
             You can unlock the Dark Garden by creating a Dark Chao. This Garden is filled with Tombs and Graves including what can only be described as a blood filled pool. This haunted Garden is quite unique.
