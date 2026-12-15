@@ -5,8 +5,13 @@ const nextConfig = {
   sassOptions: {
     prependData: `@import "./variables.scss";`
   },
-  images: {
-    unoptimized: true
+  // Serve images as-is: Netlify's image optimizer (sharp) fails to load,
+  // and the site's images are small. Next 12.2 only accepts this option
+  // under `experimental`.
+  experimental: {
+    images: {
+      unoptimized: true
+    }
   }
 };
 
