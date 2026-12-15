@@ -20,7 +20,7 @@ export default function Gardens() {
         <Image src={ ngarden } alt="Neutral Garden" />
 
         <p>
-            The garden to the right is the first garden you will have access to. This Garden contains two Chao eggs, which you will have to hatch. Also, in this Garden is the entrance to the Chao Race Stadium which you will find under the waterfall.
+            The Neutral Garden, pictured above, is the first garden you will have access to. This Garden contains two Chao eggs, which you will have to hatch. Also, in this Garden is the entrance to the Chao Race Stadium which you will find under the waterfall.
         </p>
 
         <Image src={ hgarden } alt="Hero Garden" />

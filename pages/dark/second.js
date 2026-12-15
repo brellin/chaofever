@@ -59,16 +59,16 @@ export default function DarkSecondEvolution() {
         <h3>
             Dark/Fly/Power
         </h3>
+        <h4>Common name: "Satan Chao"</h4>
         <p>
-            Common name: "Satan Chao"
             The Chao's jesters grow upwards and turn into two huge horns.
         </p>
 
         <h3>
             Dark/Fly/None
         </h3>
+        <h4>Common name: "Reala Chao"</h4>
         <p>
-            Common name: "Reala Chao"
             Just like the Basic Reala Chao except with longer jesters.
         </p>
 
