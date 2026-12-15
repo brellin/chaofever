@@ -3,7 +3,7 @@ export default function SmallAnimals() {
         <p>
             All animals will have their name, their picture, the abilities they give, the stats they give, the parts they give, and their locations. (It will be in that order.) (Note: The stats will be the number of segments the animals increase.)(Note2: The amount of each stat increase will be listed in the order of Swim, Fly, Run, Power.)
         </p>
-        <b>Blue Animals (Normal)</b>
+        <h3>Blue Animals (Normal)</h3>
 
 
         <p>
@@ -17,7 +17,7 @@ export default function SmallAnimals() {
         </p>
 
 
-        <b>Red Animals (Power)</b>
+        <h3>Red Animals (Power)</h3>
 
 
         <p>
@@ -31,7 +31,7 @@ export default function SmallAnimals() {
         </p>
 
 
-        <b>Yellow Animals (Swim)</b>
+        <h3>Yellow Animals (Swim)</h3>
 
 
         <p>
@@ -47,7 +47,7 @@ export default function SmallAnimals() {
         </p>
 
 
-        <b>Green Animals (Run)</b>
+        <h3>Green Animals (Run)</h3>
 
 
         <p>
@@ -61,7 +61,7 @@ export default function SmallAnimals() {
         </p>
 
 
-        <b>Purple Animals (Fly)</b>
+        <h3>Purple Animals (Fly)</h3>
 
 
         <p>
@@ -77,7 +77,7 @@ export default function SmallAnimals() {
         </p>
 
 
-        <b>Black Animals (Ghost)</b>
+        <h3>Black Animals (Ghost)</h3>
 
 
         <p>
@@ -93,7 +93,7 @@ export default function SmallAnimals() {
         </p>
 
 
-        <b>Gold Animals (Special)</b>
+        <h3>Gold Animals (Special)</h3>
 
 
         <p>

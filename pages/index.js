@@ -1,7 +1,14 @@
+import Link from 'next/link';
+
+const sections = [
+    { href: '/tips/grades', tone: 'tips', title: 'Tips & Tricks', text: 'Grades, gardens, breeding, items and more.' },
+    { href: '/hero/first', tone: 'hero', title: 'Hero Chao', text: 'Every Hero evolution, from first to Chaos.' },
+    { href: '/neutral/first', tone: 'neutral', title: 'Neutral Chao', text: 'Every Neutral evolution, from first to Chaos.' },
+    { href: '/dark/first', tone: 'dark', title: 'Dark Chao', text: 'Every Dark evolution, from first to Chaos.' },
+];
+
 function Home() {
     return <>
-        <h2>Welcome to Chao Fever!</h2>
-
         <p>
             Chao Fever is your home for how to raise your chao. Some of you may ask "What are chao?"
         </p>
@@ -27,9 +34,17 @@ function Home() {
 
         <p>
             To get them all, you must evolve them. I have a page up that is all about evolving them. It is under
-            the "Chao Tips and Tricks" tab on the left hand side of the page. If you are interested, check it
-            out.
+            the "Tips & Tricks" section of the menu. If you are interested, check it out.
         </p>
+
+        <div className="card-grid">
+            { sections.map(s => <Link href={ s.href } key={ s.href }>
+                <a className={ `card tone-${ s.tone }` }>
+                    <span className="card-title">{ s.title }</span>
+                    <span className="card-text">{ s.text }</span>
+                </a>
+            </Link>) }
+        </div>
     </>;
 }
 

@@ -3,7 +3,7 @@ import Link from 'next/link';
 export default function Grades() {
     return <>
         <p>
-            Your chao's grades are very important in <Link href="/tips/compete"><a>Competitions</a></Link>. You can check your grades at the Doctor's office (see <Link href="/tips/kindergarten"><a>Chao Kindergarten</a></Link>.) Ask for the Medical Chart. It looks like the chart to the right.
+            Your chao's grades are very important in <Link href="/tips/competitions"><a>Competitions</a></Link>. You can check your grades at the Doctor's office (see <Link href="/tips/kindergarten"><a>Chao Kindergarten</a></Link>.) Ask for the Medical Chart.
         </p>
 
         <p>
